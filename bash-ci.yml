@@ -1,5 +1,6 @@
 
-
+name :bash_ci_run
+on:push
 jobs:
   ci-bash:
   branches: [BASH-CI]
